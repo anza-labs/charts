@@ -66,6 +66,17 @@
             "accessKey": {
               "type": "string"
             },
+            "caSecret": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            },
             "create": {
               "type": "boolean"
             },

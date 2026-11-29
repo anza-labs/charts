@@ -124,6 +124,54 @@ tests:
             secretRef:
               name: RELEASE-NAME-pocket-id-backup
 
+  - it: Should mount a custom backup CA in the initContainer
+    set:
+      backup:
+        enabled: true
+        secret:
+          caSecret:
+            name: custom-ca-chain
+            key: ca.crt
+    asserts:
+      - contains:
+          path: spec.template.spec.volumes
+          content:
+            name: backup-ca
+            secret:
+              secretName: custom-ca-chain
+      - contains:
+          path: spec.template.spec.initContainers[0].volumeMounts
+          content:
+            name: backup-ca
+            mountPath: /mnt/backup-ca
+            readOnly: true
+      - contains:
+          path: spec.template.spec.initContainers[0].env
+          content:
+            name: AWS_CA_BUNDLE
+            value: /mnt/backup-ca/ca.crt
+
+  - it: Should mount a custom backup CA in the replication sidecar
+    set:
+      backup:
+        enabled: true
+        secret:
+          caSecret:
+            name: custom-ca-chain
+            key: ca.crt
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[1].volumeMounts
+          content:
+            name: backup-ca
+            mountPath: /mnt/backup-ca
+            readOnly: true
+      - contains:
+          path: spec.template.spec.containers[1].env
+          content:
+            name: AWS_CA_BUNDLE
+            value: /mnt/backup-ca/ca.crt
+
   - it: Should propagate custom backup.secret.name to initContainer envFrom
     set:
       backup:

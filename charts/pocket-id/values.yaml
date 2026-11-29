@@ -307,6 +307,12 @@ backup:
     # -- Specifies name of a secret used to configure the pocket-id.
     # If not filled, uses full name.
     name: ""
+    # -- Existing Secret containing a custom CA bundle for S3 backup replicas.
+    caSecret:
+      # -- Name of the Secret containing the custom CA bundle.
+      name: ""
+      # -- Key in the Secret containing the custom CA bundle.
+      key: ""
 
     # -- Primary S3 access key.
     accessKey: ""
