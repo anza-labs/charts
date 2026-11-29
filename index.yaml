@@ -306,6 +306,38 @@ entries:
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
+          description: '**deps:** update ghcr.io/hargata/lubelogger docker tag to v1.7.5'
+          links:
+          - name: 'GitHub Issue #503'
+            url: https://github.com/anza-labs/charts/issues/503
+          - name: Commit bb4c157
+            url: https://github.com/anza-labs/charts/commit/bb4c157de1a454b9918b92db29ac52f95b21f9bd
+      artifacthub.io/immutable: "true"
+    apiVersion: v2
+    appVersion: v1.7.5
+    created: "2026-11-29T17:36:51.942148427Z"
+    description: 'LubeLogger is a web-based vehicle maintenance and fuel mileage tracker '
+    digest: 14e23f1444adceaf4862aa159819e89c329f7ed8cc517fdfb3ad7ab6a03d44a4
+    home: https://lubelogger.com
+    icon: https://raw.githubusercontent.com/anza-labs/charts/main/charts/lubelogger/icon.png
+    keywords:
+    - vechicle
+    - maintenance
+    - dashboard
+    maintainers:
+    - email: maturb@proton.me
+      name: shanduur
+      url: http://linkedin.com/in/urbanekmateusz
+    name: lubelogger
+    sources:
+    - https://github.com/hargata/lubelog
+    type: application
+    urls:
+    - https://github.com/anza-labs/charts/releases/download/lubelogger-1.4.11/lubelogger-1.4.11.tgz
+    version: 1.4.11
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
           description: '**deps:** update docker.io/curlimages/curl docker tag to v8.23.0'
           links:
           - name: 'GitHub Issue #483'
@@ -4645,4 +4677,4 @@ entries:
     urls:
     - https://github.com/anza-labs/charts/releases/download/registry-0.1.0/registry-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-11T11:30:27.557128803Z"
+generated: "2026-11-29T17:36:52.132878181Z"
