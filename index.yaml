@@ -1945,6 +1945,41 @@ entries:
   - annotations:
       artifacthub.io/category: security
       artifacthub.io/changes: |-
+        - kind: changed
+          description: '**deps:** update ghcr.io/pocket-id/pocket-id docker tag to v2.19.3'
+          links:
+          - name: 'GitHub Issue #502'
+            url: https://github.com/anza-labs/charts/issues/502
+          - name: Commit 501f016
+            url: https://github.com/anza-labs/charts/commit/501f0161af20c6dd9e80d12c0d46b4f44676ce77
+      artifacthub.io/immutable: "true"
+    apiVersion: v2
+    appVersion: v2.19.3
+    created: "2026-11-29T18:05:09.875848193Z"
+    description: 'pocket-id is a simple and easy-to-use OIDC provider that allows
+      users to authenticate with their passkeys to your services. '
+    digest: 19d782fd90327f899b930752abf4bcab2d3a84538211e85055344fc042552cc9
+    home: https://pocket-id.org
+    icon: https://raw.githubusercontent.com/anza-labs/charts/main/charts/pocket-id/icon.png
+    keywords:
+    - idp
+    - oidc
+    - passkeys
+    - sso
+    maintainers:
+    - email: maturb@proton.me
+      name: shanduur
+      url: http://linkedin.com/in/urbanekmateusz
+    name: pocket-id
+    sources:
+    - https://github.com/pocket-id/pocket-id
+    type: application
+    urls:
+    - https://github.com/anza-labs/charts/releases/download/pocket-id-2.3.1/pocket-id-2.3.1.tgz
+    version: 2.3.1
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |-
         - kind: added
           description: '**pocket-id:** add argument to restore command in statefulset.yaml'
           links:
@@ -4711,4 +4746,4 @@ entries:
     urls:
     - https://github.com/anza-labs/charts/releases/download/registry-0.1.0/registry-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-29T17:43:34.009969613Z"
+generated: "2026-11-29T18:05:09.876224997Z"
