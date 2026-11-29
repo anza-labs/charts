@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/anza-labs/charts/compare/glauth-1.0.2...glauth-v1.0.3) (2026-11-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/glauth/glauth docker tag to v2.5.5 ([#504](https://github.com/anza-labs/charts/issues/504)) ([b7d7e5c](https://github.com/anza-labs/charts/commit/b7d7e5cb86d5e0c6f0d7819cf197d4dae6bbfc32))
+
 ## [1.0.2](https://github.com/anza-labs/charts/compare/glauth-1.0.1...glauth-v1.0.2) (2026-09-26)
 
 
