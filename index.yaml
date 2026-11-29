@@ -90,6 +90,40 @@ entries:
       artifacthub.io/category: security
       artifacthub.io/changes: |-
         - kind: changed
+          description: '**deps:** update ghcr.io/glauth/glauth docker tag to v2.5.5'
+          links:
+          - name: 'GitHub Issue #504'
+            url: https://github.com/anza-labs/charts/issues/504
+          - name: Commit b7d7e5c
+            url: https://github.com/anza-labs/charts/commit/b7d7e5cb86d5e0c6f0d7819cf197d4dae6bbfc32
+      artifacthub.io/immutable: "true"
+    apiVersion: v2
+    appVersion: v2.4.0
+    created: "2026-11-29T17:43:34.009745797Z"
+    description: 'glauth is a lightweight LDAP server for development, home use, or
+      CI. '
+    digest: 3ae99d4cfef7d06343015cbedf428703b3e0d1f76402034e105c7a7d5e62f1b8
+    home: https://glauth.github.io
+    icon: https://raw.githubusercontent.com/anza-labs/charts/main/charts/glauth/icon.png
+    keywords:
+    - idp
+    - ldap
+    - sso
+    maintainers:
+    - email: maturb@proton.me
+      name: shanduur
+      url: http://linkedin.com/in/urbanekmateusz
+    name: glauth
+    sources:
+    - https://github.com/glauth/glauth
+    type: application
+    urls:
+    - https://github.com/anza-labs/charts/releases/download/glauth-1.0.3/glauth-1.0.3.tgz
+    version: 1.0.3
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |-
+        - kind: changed
           description: '**deps:** update ghcr.io/glauth/glauth docker tag to v2.5.4'
           links:
           - name: 'GitHub Issue #471'
@@ -4677,4 +4711,4 @@ entries:
     urls:
     - https://github.com/anza-labs/charts/releases/download/registry-0.1.0/registry-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-29T17:36:52.132878181Z"
+generated: "2026-11-29T17:43:34.009969613Z"
