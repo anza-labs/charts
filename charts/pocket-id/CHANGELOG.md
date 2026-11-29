@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.1](https://github.com/anza-labs/charts/compare/pocket-id-2.3.0...pocket-id-v2.3.1) (2026-11-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/pocket-id/pocket-id docker tag to v2.19.3 ([#502](https://github.com/anza-labs/charts/issues/502)) ([501f016](https://github.com/anza-labs/charts/commit/501f0161af20c6dd9e80d12c0d46b4f44676ce77))
+
 ## [2.3.0](https://github.com/anza-labs/charts/compare/pocket-id-2.2.2...pocket-id-v2.3.0) (2026-11-11)
 
 
