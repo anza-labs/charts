@@ -63,6 +63,8 @@ helm uninstall pocket-id
 | backup.monitorInterval | string | `"1s"` | Interval for monitoring in Go duration format (e.g. "30s"). If empty, default is used. |
 | backup.resources | object | `{}` |  |
 | backup.secret.accessKey | string | `""` | Primary S3 access key. |
+| backup.secret.caSecret.key | string | `""` | Key in the Secret containing the custom CA bundle. |
+| backup.secret.caSecret.name | string | `""` | Name of the Secret containing the custom CA bundle. |
 | backup.secret.create | bool | `true` | Specifies whether a secret should be created. |
 | backup.secret.name | string | `""` | Specifies name of a secret used to configure the pocket-id. If not filled, uses full name. |
 | backup.secret.replicas | list | `[]` |  |
@@ -185,4 +187,3 @@ helm uninstall pocket-id
 | updateStrategy.rollingUpdate.maxUnavailable | string | `"100%"` |  |
 | updateStrategy.rollingUpdate.partition | int | `0` |  |
 | updateStrategy.type | string | `"RollingUpdate"` | The deployment strategy to use to replace existing pods with new ones. Options: "RollingUpdate" or "OnDelete". |
-

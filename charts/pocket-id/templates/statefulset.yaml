@@ -48,6 +48,11 @@ spec:
           configMap:
             name: {{ include "pocket-id.backupConfig" . }}
       {{- end }}
+      {{- if and .Values.backup.enabled .Values.backup.secret.caSecret.name .Values.backup.secret.caSecret.key }}
+        - name: backup-ca
+          secret:
+            secretName: {{ .Values.backup.secret.caSecret.name }}
+      {{- end }}
       {{- if .Values.persistence.data.hostPath.enabled }}
         - name: {{ include "pocket-id.pvcData" . }}
           hostPath:
@@ -83,6 +88,16 @@ spec:
               mountPath: /app/data
             - name: config
               mountPath: /mnt/config
+            {{- if and .Values.backup.secret.caSecret.name .Values.backup.secret.caSecret.key }}
+            - name: backup-ca
+              mountPath: /mnt/backup-ca
+              readOnly: true
+            {{- end }}
+          {{- if and .Values.backup.secret.caSecret.name .Values.backup.secret.caSecret.key }}
+          env:
+            - name: AWS_CA_BUNDLE
+              value: "/mnt/backup-ca/{{ .Values.backup.secret.caSecret.key }}"
+          {{- end }}
           envFrom:
             - secretRef:
                 name: {{ include "pocket-id.backupSecret" . }}
@@ -132,6 +147,16 @@ spec:
               mountPath: /app/data
             - name: config
               mountPath: /mnt/config
+            {{- if and .Values.backup.secret.caSecret.name .Values.backup.secret.caSecret.key }}
+            - name: backup-ca
+              mountPath: /mnt/backup-ca
+              readOnly: true
+            {{- end }}
+          {{- if and .Values.backup.secret.caSecret.name .Values.backup.secret.caSecret.key }}
+          env:
+            - name: AWS_CA_BUNDLE
+              value: "/mnt/backup-ca/{{ .Values.backup.secret.caSecret.key }}"
+          {{- end }}
           ports:
             - name: backup-metrics
               containerPort: 8081
