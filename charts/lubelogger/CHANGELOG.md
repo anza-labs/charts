@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.11](https://github.com/anza-labs/charts/compare/lubelogger-1.4.10...lubelogger-v1.4.11) (2026-11-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/hargata/lubelogger docker tag to v1.7.5 ([#503](https://github.com/anza-labs/charts/issues/503)) ([bb4c157](https://github.com/anza-labs/charts/commit/bb4c157de1a454b9918b92db29ac52f95b21f9bd))
+
 ## [1.4.10](https://github.com/anza-labs/charts/compare/lubelogger-1.4.9...lubelogger-v1.4.10) (2026-11-11)
 
 
