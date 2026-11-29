@@ -18,12 +18,12 @@ annotations:
   artifacthub.io/immutable: "true"
   artifacthub.io/changes: |-
     - kind: changed
-      description: '**deps:** update ghcr.io/glauth/glauth docker tag to v2.5.4'
+      description: '**deps:** update ghcr.io/glauth/glauth docker tag to v2.5.5'
       links:
-      - name: 'GitHub Issue #471'
-        url: https://github.com/anza-labs/charts/issues/471
-      - name: Commit ef8890c
-        url: https://github.com/anza-labs/charts/commit/ef8890c18f5831c828635d9bbf6304ec162aa0b0
+      - name: 'GitHub Issue #504'
+        url: https://github.com/anza-labs/charts/issues/504
+      - name: Commit b7d7e5c
+        url: https://github.com/anza-labs/charts/commit/b7d7e5cb86d5e0c6f0d7819cf197d4dae6bbfc32
 maintainers:
   - name: shanduur
     email: maturb@proton.me
