@@ -256,7 +256,7 @@ backup:
     # -- Registry and repository for the litestream image.
     repository: docker.io/litestream/litestream
     # -- Tag for the image.
-    tag: "0.5.18"
+    tag: "0.5.20"
     # -- Image pull policy.
     pullPolicy: IfNotPresent
 
