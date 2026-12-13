@@ -193,7 +193,7 @@ KUBE_LINTER_VERSION ?= v0.8.3
 KUBECTL_VERSION ?= v1.37.3
 
 # renovate: datasource=github-tags depName=mikefarah/yq
-YQ_VERSION ?= v4.54.3
+YQ_VERSION ?= v4.55.1
 
 ## Tool Binaries
 CHAINSAW                ?= $(LOCALBIN)/chainsaw-$(CHAINSAW_VERSION)
